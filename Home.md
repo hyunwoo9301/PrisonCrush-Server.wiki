@@ -26,6 +26,6 @@
 
 * Putty
 
-### Unity Plugin
+### 유니티
 
 * LitJson
